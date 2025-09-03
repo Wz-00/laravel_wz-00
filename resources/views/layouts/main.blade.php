@@ -13,6 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.datatables.net/1.11.3/css/dataTables.bootstrap5.min.css">
     <link rel="stylesheet" href="https://cdn.datatables.net/2.1.7/css/dataTables.dataTables.css">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
     <style>
         body {
             background-color: #e5e5e5;
@@ -21,9 +22,8 @@
 </head>
 <body>
     @include('partials.navbar')
-    <div class="container">
-        @yield('body')
-    </div>
+    @yield('body')
+    
     <footer>
         @include('partials.footer')
     </footer>

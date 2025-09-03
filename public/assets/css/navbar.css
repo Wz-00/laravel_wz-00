@@ -1,9 +1,10 @@
 .navbar {
-    position: fixed;
-    overflow: visible;
+    position: fixed !important;
+    overflow: hidden;
     background-color: #ffffff;
     width: 100%;
     box-shadow: 0px 0px 4px 1px #414242;
+    z-index: 99;
 }
 
 .navbar .navbar-brand{
@@ -12,7 +13,7 @@
     color: black;
     margin-left: 1rem;
 }
-.navbar .nav-item .nav-link {
+.navbar .nav-item{
     color: black;
     font-size: 1.1rem;
     margin-right: 1rem;

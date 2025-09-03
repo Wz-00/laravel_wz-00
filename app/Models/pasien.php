@@ -9,9 +9,10 @@ use Illuminate\Notifications\Notifiable;
 class pasien extends Model
 {
     use HasFactory, Notifiable;
+    protected $table = 'pasiens';
     protected $guarded = ['id'];
 
     public function hospital(){
-        return $this->belongsTo(Hospital::class);
+        return $this->belongsTo(Hospital::class, 'id_rs', 'id');
     }
 }

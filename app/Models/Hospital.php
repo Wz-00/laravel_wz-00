@@ -10,7 +10,8 @@ class Hospital extends Model
 {
     use HasFactory, Notifiable;
     protected $guarded = ['id'];
+    protected $table = 'hospitals';
     public function pasien(){
-        return $this->hasMany(pasien::class);
+        return $this->hasMany(pasien::class, 'id_rs', 'id');
     }
 }
